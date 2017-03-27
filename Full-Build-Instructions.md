@@ -1,0 +1,64 @@
+### Follow kinetic install instructions for ROS:
+http://wiki.ros.org/kinetic/Installation/Ubuntu
+
+### Setup your sources.list
+`sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'`
+
+### Set up your keys
+`sudo apt-key adv --keyserver hkp://ha.pool.sks-keyservers.net:80 --recv-key 421C365BD9FF1F717815A3895523BAEEB01FA116`
+
+`sudo apt-get update && sudo apt-get upgrade`
+
+**Optional:**
+
+`sudo apt-get remove libreoffice*`
+
+### VNC/remote ssh Setup:
+`sudo apt-get install vino ssh gedit`
+
+`vino-preferences`
+
+**Check:**
+* Allow other users to view your desktop
+* Allow other users to control your desktop
+
+**Uncheck:**
+* You must confirm each access to this machine.
+
+gsettings set org.gnome.Vino require-encryption false
+Add to startup group on Mate:
+System > Control Center > Startup Applications
+Add
+Name: Remote Desktop
+Command Path:
+/usr/lib/vino/vino-server
+http://ubuntuhandbook.org/index.php/2016/07/remote-access-ubuntu-16-04/
+
+### Dependencies: 
+`sudo apt-get install git build-essential ros-kinetic-desktop`
+
+`sudo rosdep init`
+
+`rosdep update`
+
+`apt-cache search ros-kinetic` (not actual dependency)
+
+
+
+
+## RealSense:
+http://wiki.ros.org/librealsense#Installation_Prerequisites
+` sudo apt-get install ros-kinetic-librealsense ros-kinetic-realsense-camera`
+` roslaunch realsense_camera sr300_nodelet_rgbd.launch`
+
+TurtleBot & Nav
+sudo apt-get install ros-kinetic-turtlebot* libudev-dev ros-kinetic-find-object-2d ros-kinetic-rtabmap-ros ros-kinetic-moveit ros-kinetic-octomap-ros ros-kinetic-manipulation-msgs
+
+
+source /opt/ros/kinetic/setup.bash
+cd ~
+mkdir -p ~/turtlebot2i/src
+cd ~/turtlebot2i/src
+git clone https://github.com/dresnerrobotics/turtlebot2i.git .
+cd ..
+catkin_make
