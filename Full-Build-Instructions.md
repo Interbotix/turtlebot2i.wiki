@@ -40,12 +40,14 @@
 
 `apt-cache search ros-kinetic` (not actual dependency)
 
-## RealSense:
-http://wiki.ros.org/librealsense#Installation_Prerequisites
+## RealSense ROS Package Install:
+* http://wiki.ros.org/librealsense#Installation_Prerequisites
+
 ` sudo apt-get install ros-kinetic-librealsense ros-kinetic-realsense-camera`
+
 ` roslaunch realsense_camera sr300_nodelet_rgbd.launch`
 
-## TurtleBot & Nav
+## TurtleBot 2i ROS Package Install
 `sudo apt-get install ros-kinetic-turtlebot* libudev-dev ros-kinetic-find-object-2d ros-kinetic-rtabmap-ros ros-kinetic-moveit ros-kinetic-octomap-ros ros-kinetic-manipulation-msgs`
 
 ## Setup TurtleBot2i Source Code & Catkin Environment
