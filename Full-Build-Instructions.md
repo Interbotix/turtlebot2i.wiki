@@ -62,6 +62,10 @@
 
 `git clone https://github.com/dresnerrobotics/turtlebot2i.git .`
 
+`git clone https://github.com/Interbotix/arbotix_ros.git -b turtlebot2i`
+
+`git clone https://github.com/Interbotix/phantomx_pincher_arm.git`
+
 `cd ..`
 
 `catkin_make`
