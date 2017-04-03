@@ -66,6 +66,8 @@
 
 `git clone https://github.com/Interbotix/phantomx_pincher_arm.git`
 
+`git clone https://github.com/Interbotix/ros_astra_camera -b filterlibrary`
+
 `cd ..`
 
 `catkin_make`
