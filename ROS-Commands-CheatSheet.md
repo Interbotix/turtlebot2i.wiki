@@ -70,7 +70,7 @@
 `roslaunch turtlebot_arm_block_manipulation block_sorting_demo.launch`
 
 
-## Arm Tool Detection and Marker Handling (WIP)
+# Arm Tool Detection and Marker Handling (WIP)
 
 Note: Expects Expo dry erase marker in 3D printed holder to be in view. Works well on dry erase board with low friction
 
@@ -83,7 +83,7 @@ Note: Expects Expo dry erase marker in 3D printed holder to be in view. Works we
 `roslaunch turtlebot_arm_marker_manipulation marker_demo.launch`
 
 
-## Arm Block/2cm Object Sorting & Interactive Manipulation
+# Arm Block/2cm Object Sorting & Interactive Manipulation
 
 * Blocks found in center view can be sorted by color (green/not-green)
 * Blocks can be clicked and moved in RViz and will be repositioned by the robot
@@ -106,7 +106,6 @@ Note: Expects Expo dry erase marker in 3D printed holder to be in view. Works we
 `rostopic pub /named_pose_director/goal turtlebot_arm_pose_director/NamedPoseDirectorActionGoal '{goal: { named_pose: "pose_parked"}}'`
 
 `rostopic pub /named_pose_director/goal turtlebot_arm_pose_director/NamedPoseDirectorActionGoal '{goal: { named_pose: "pose_grasping"}}'`
-
 
 
 ## Pincher Arm MoveIt! Demo
