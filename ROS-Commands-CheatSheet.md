@@ -69,21 +69,13 @@
 
 `roslaunch turtlebot_arm_block_manipulation block_sorting_demo.launch`
 
-# Pincher Arm MoveIt! Demo
+## Pincher Arm MoveIt! Demo
 
 `roslaunch turtlebot2i_bringup turtlebot2i_basic.launch`
 
 `roslaunch turtlebot2i_moveit_config turtlebot_moveit.launch sim:=false`
 
-## Pincher Arm Stationary MoveIt! Demo
-
-* (unsupported WIP, stationary config)
-
-`roslaunch phantomx_pincher_arm_bringup arm.launch`
-
-`roslaunch phantomx_pincher_arm_moveit_config phantomx_pincher_arm_moveit.launch sim:=false`
-
-# Arm Block/2cm Object Sorting & Interactive Manipulation
+## Arm Block/2cm Object Sorting & Interactive Manipulation
 
 * Blocks found in center view can be sorted by color (green/not-green)
 * Blocks can be clicked and moved in RViz and will be repositioned by the robot
@@ -96,7 +88,7 @@
 
 `roslaunch turtlebot_arm_block_manipulation block_sorting_demo.launch at_dock:=true/false auto_sort:=false/true`
 
-# Arm Tool Detection and Marker Handling (WIP)
+## Arm Tool Detection and Marker Handling (WIP)
 
 Note: Expects Expo dry erase marker in 3D printed holder to be in view. Works well on dry erase board with low friction
 
@@ -108,7 +100,6 @@ Note: Expects Expo dry erase marker in 3D printed holder to be in view. Works we
 
 `roslaunch turtlebot_arm_marker_manipulation marker_demo.launch`
 
-
 ## Custom arm_pose_director (action server) with CLI example
 
 * This simple action server moves the arm to a named pose typically found in the SRDF
@@ -118,10 +109,6 @@ Note: Expects Expo dry erase marker in 3D printed holder to be in view. Works we
 `rostopic pub /named_pose_director/goal turtlebot_arm_pose_director/NamedPoseDirectorActionGoal '{goal: { named_pose: "pose_parked"}}'`
 
 `rostopic pub /named_pose_director/goal turtlebot_arm_pose_director/NamedPoseDirectorActionGoal '{goal: { named_pose: "pose_grasping"}}'`
-
-
-
-
 
 ## Gazebo Simulation 
 
@@ -146,3 +133,13 @@ Note: Expects Expo dry erase marker in 3D printed holder to be in view. Works we
 `rqt`
 
 `menu [Perspectives] / [Import...] and import /rqt_perspectives/NewTest.perspective`
+
+# Misc.
+
+## Pincher Arm Stationary MoveIt! Demo
+
+* (unsupported WIP, stationary config)
+
+`roslaunch phantomx_pincher_arm_bringup arm.launch`
+
+`roslaunch phantomx_pincher_arm_moveit_config phantomx_pincher_arm_moveit.launch sim:=false`
