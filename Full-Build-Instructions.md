@@ -45,8 +45,6 @@
 
 ` sudo apt-get install ros-kinetic-librealsense ros-kinetic-realsense-camera`
 
-` roslaunch realsense_camera sr300_nodelet_rgbd.launch`
-
 ## TurtleBot 2i ROS Package Install
 `sudo apt-get install ros-kinetic-turtlebot* libudev-dev ros-kinetic-find-object-2d ros-kinetic-rtabmap-ros ros-kinetic-moveit ros-kinetic-octomap-ros ros-kinetic-manipulation-msgs`
 
