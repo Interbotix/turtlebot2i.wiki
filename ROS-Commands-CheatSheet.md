@@ -1,10 +1,24 @@
-## Testing Hardware & Sensors
+# Testing Hardware & Sensors
 
-### RealSense
+### Kobuki Base
+` roslaunch KOBUKI_PCKG PLACEHOLDER.launch`
 
+### Arbotix
+` roslaunch arbotix_ros PLACEHOLDER.launch`
+
+### RealSense SR300
 ` roslaunch realsense_camera sr300_nodelet_rgbd.launch`
 
-## TurtleBot 2i Basic Bringup & Demo Launch
+### RealSense ZR300
+
+` roslaunch realsense_camera PLACEHOLDER.launch`
+
+### Astra Camera
+
+` roslaunch astra_camera PLACEHOLDER.launch`
+
+
+# TurtleBot 2i Bringup & Demo Launch
 
 ### To bring up the base, arm and sensors only:
 
@@ -60,11 +74,11 @@
 
 Note: Expects Expo dry erase marker in 3D printed holder to be in view. Works well on dry erase board with low friction
 
-*Bring up robot with arm and moveit:
+### Bring up robot with arm and moveit:
 
 `roslaunch turtlebot2i_bringup turtlebot2i_demo1.launch new_rtabmap:=true`
 
-* Start tool detection and pick and draw action servers:
+### Start tool detection and pick and draw action servers:
 
 `roslaunch turtlebot_arm_marker_manipulation marker_demo.launch`
 
@@ -74,11 +88,11 @@ Note: Expects Expo dry erase marker in 3D printed holder to be in view. Works we
 * Blocks found in center view can be sorted by color (green/not-green)
 * Blocks can be clicked and moved in RViz and will be repositioned by the robot
 
-*Bring up robot with arm and moveit:
+### Bring up robot with arm and moveit:
 
 `roslaunch turtlebot2i_bringup turtlebot2i_demo1.launch new_rtabmap:=true`
 
-*Start block detection, interactive manipulation and pickandplace action servers:
+### Start block detection, interactive manipulation and pickandplace action servers:
 
 `roslaunch turtlebot_arm_block_manipulation block_sorting_demo.launch at_dock:=true/false auto_sort:=false/true`
 
@@ -94,15 +108,16 @@ Note: Expects Expo dry erase marker in 3D printed holder to be in view. Works we
 `rostopic pub /named_pose_director/goal turtlebot_arm_pose_director/NamedPoseDirectorActionGoal '{goal: { named_pose: "pose_grasping"}}'`
 
 
-## Pincher Arm MoveIt! Demo
 
-*On robot
+## Pincher Arm MoveIt! Demo
 
 `roslaunch turtlebot2i_bringup turtlebot2i_basic.launch`
 
 `roslaunch turtlebot2i_moveit_config turtlebot_moveit.launch sim:=false`
 
-*Off robot (unsupported WIP, stationary config)
+## Pincher Arm Stationary MoveIt! Demo
+
+* (unsupported WIP, stationary config)
 
 `roslaunch phantomx_pincher_arm_bringup arm.launch`
 
