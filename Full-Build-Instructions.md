@@ -76,12 +76,19 @@
 * You will need to place the following at the bottom of your .bashrc file
 
 `source /opt/ros/kinetic/setup.bash`
+
 `alias goros='source devel/setup.sh'`
+
 `export ROS_HOSTNAME=example.hostname`
+
 `export TURTLEBOT_3D_SENSOR=astra`
+
 `export TURTLEBOT_3D_SENSOR2=sr300`
+
 `export TURTLEBOT_BATTERY=None`
+
 `export TURTLEBOT_STACKS=interbotix`
+
 `export TURTLEBOT_ARM=pincher`
 
 * For ZR300 Config, replace astra with zr300
