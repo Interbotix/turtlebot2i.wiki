@@ -22,7 +22,13 @@
 **Uncheck:**
 * You must confirm each access to this machine.
 
+### Disable require-encryption if your VNC client does not support it.
+
+* Ubuntu: 
+
 `gsettings set org.gnome.Vino require-encryption false`
+
+* Ubuntu Mate:
 
 **Add to startup group on Mate:**
 
