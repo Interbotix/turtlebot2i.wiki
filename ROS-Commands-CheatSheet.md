@@ -69,19 +69,19 @@
 
 `roslaunch turtlebot_arm_block_manipulation block_sorting_demo.launch`
 
+# Pincher Arm MoveIt! Demo
 
-# Arm Tool Detection and Marker Handling (WIP)
+`roslaunch turtlebot2i_bringup turtlebot2i_basic.launch`
 
-Note: Expects Expo dry erase marker in 3D printed holder to be in view. Works well on dry erase board with low friction
+`roslaunch turtlebot2i_moveit_config turtlebot_moveit.launch sim:=false`
 
-### Bring up robot with arm and moveit:
+## Pincher Arm Stationary MoveIt! Demo
 
-`roslaunch turtlebot2i_bringup turtlebot2i_demo1.launch new_rtabmap:=true`
+* (unsupported WIP, stationary config)
 
-### Start tool detection and pick and draw action servers:
+`roslaunch phantomx_pincher_arm_bringup arm.launch`
 
-`roslaunch turtlebot_arm_marker_manipulation marker_demo.launch`
-
+`roslaunch phantomx_pincher_arm_moveit_config phantomx_pincher_arm_moveit.launch sim:=false`
 
 # Arm Block/2cm Object Sorting & Interactive Manipulation
 
@@ -96,6 +96,18 @@ Note: Expects Expo dry erase marker in 3D printed holder to be in view. Works we
 
 `roslaunch turtlebot_arm_block_manipulation block_sorting_demo.launch at_dock:=true/false auto_sort:=false/true`
 
+# Arm Tool Detection and Marker Handling (WIP)
+
+Note: Expects Expo dry erase marker in 3D printed holder to be in view. Works well on dry erase board with low friction
+
+### Bring up robot with arm and moveit:
+
+`roslaunch turtlebot2i_bringup turtlebot2i_demo1.launch new_rtabmap:=true`
+
+### Start tool detection and pick and draw action servers:
+
+`roslaunch turtlebot_arm_marker_manipulation marker_demo.launch`
+
 
 ## Custom arm_pose_director (action server) with CLI example
 
@@ -108,19 +120,7 @@ Note: Expects Expo dry erase marker in 3D printed holder to be in view. Works we
 `rostopic pub /named_pose_director/goal turtlebot_arm_pose_director/NamedPoseDirectorActionGoal '{goal: { named_pose: "pose_grasping"}}'`
 
 
-## Pincher Arm MoveIt! Demo
 
-`roslaunch turtlebot2i_bringup turtlebot2i_basic.launch`
-
-`roslaunch turtlebot2i_moveit_config turtlebot_moveit.launch sim:=false`
-
-## Pincher Arm Stationary MoveIt! Demo
-
-* (unsupported WIP, stationary config)
-
-`roslaunch phantomx_pincher_arm_bringup arm.launch`
-
-`roslaunch phantomx_pincher_arm_moveit_config phantomx_pincher_arm_moveit.launch sim:=false`
 
 
 ## Gazebo Simulation 
