@@ -3,7 +3,7 @@
 ` roslaunch realsense_camera sr300_nodelet_rgbd.launch`
 
 
-//Bringup up the robot
+## Bringup up the robot
 
 	*To bring up the base, arm and sensors only:
 	roslaunch turtlebot2i_bringup turtlebot2i_basic.launch
@@ -70,41 +70,35 @@
 	roslaunch turtlebot_arm_block_manipulation block_sorting_demo.launch at_dock:=true/false auto_sort:=false/true
 
 
-Custom arm_pose_director (action server) with CLI example
-This simple action server moves the arm to a named pose typically found in the SRDF
+## Custom arm_pose_director (action server) with CLI example
+* This simple action server moves the arm to a named pose typically found in the SRDF
 
-	roslaunch turtlebot_arm_pose_director demo.launch
+`roslaunch turtlebot_arm_pose_director demo.launch`
 
-	rostopic pub /named_pose_director/goal turtlebot_arm_pose_director/NamedPoseDirectorActionGoal '{goal: { named_pose: "pose_parked"}}'
-	rostopic pub /named_pose_director/goal turtlebot_arm_pose_director/NamedPoseDirectorActionGoal '{goal: { named_pose: "pose_grasping"}}'
+`rostopic pub /named_pose_director/goal turtlebot_arm_pose_director/NamedPoseDirectorActionGoal '{goal: { named_pose: "pose_parked"}}'`
 
-
-//Pincher Arm MoveIt! Demo
-
-	*On robot
-	roslaunch turtlebot2i_bringup turtlebot2i_basic.launch
-	roslaunch turtlebot2i_moveit_config turtlebot_moveit.launch sim:=false
-
-	*Off robot
-	roslaunch phantomx_pincher_arm_bringup arm.launch
-	roslaunch phantomx_pincher_arm_moveit_config phantomx_pincher_arm_moveit.launch sim:=false
+`rostopic pub /named_pose_director/goal turtlebot_arm_pose_director/NamedPoseDirectorActionGoal '{goal: { named_pose: "pose_grasping"}}'`
 
 
-//Remote view the robot
+## Pincher Arm MoveIt! Demo
 
-	export ROS_MASTER_URI=http://my.robot.address:11311
-	roslaunch turtlebot2i_bringup remote_view.launch
+*On robot
+`roslaunch turtlebot2i_bringup turtlebot2i_basic.launch`
+`roslaunch turtlebot2i_moveit_config turtlebot_moveit.launch sim:=false`
+
+*Off robot
+`roslaunch phantomx_pincher_arm_bringup arm.launch`
+`roslaunch phantomx_pincher_arm_moveit_config phantomx_pincher_arm_moveit.launch sim:=false`
 
 
-
-
-/Gazebo Simulation ( http://gazebosim.org/tutorials/?tut=ros_control )
+## Gazebo Simulation 
+( http://gazebosim.org/tutorials/?tut=ros_control )
 
 	*Gazebo, arm joint controllers, empty turtlebot2i world:
-	roslaunch turtlebot2i_gazebo turtlebot_world.launch
+`	roslaunch turtlebot2i_gazebo turtlebot_world.launch`
 
 	*Arm Joint Controllers
-	roslaunch turtlebot2i_control turtlebot2i_control.launch
+	`roslaunch turtlebot2i_control turtlebot2i_control.launch`
 
 	*Manually Command Arm
 	rostopic pub -1 /turtlebot/arm_shoulder_pan_position_controller/command std_msgs/Float64 "data: 0.4"
