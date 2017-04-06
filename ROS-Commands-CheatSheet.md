@@ -1,76 +1,90 @@
 ## Testing Hardware & Sensors
 
+### RealSense
+
 ` roslaunch realsense_camera sr300_nodelet_rgbd.launch`
 
+## TurtleBot 2i Basic Bringup & Demo Launch
 
-## Bringup up the robot
+### To bring up the base, arm and sensors only:
 
-	*To bring up the base, arm and sensors only:
-	roslaunch turtlebot2i_bringup turtlebot2i_basic.launch
+`roslaunch turtlebot2i_bringup turtlebot2i_basic.launch`
 
-	*To bring up the full robot with mapping, arm pose manager, moveit and zone detection:
-	roslaunch turtlebot2i_bringup turtlebot2i_demo1.launch
-		No parameters: Mapping will resume using last ~/.ros/rtabmap.db
-		Optional parameters:
-			new_rtabmap:=true 	*Delete rtabmap.db on start
-			localization:=true  *Use rtabmap for localization (existing map)
-			rviz:=true			*Load RViz with launch (local/NUC)
-			rtabmapviz:=true 	*Load RTAB-Map GUI with launch
+### To bring up the full robot with mapping, arm pose manager, moveit and zone detection:
 
+`roslaunch turtlebot2i_bringup turtlebot2i_demo1.launch`
 
-//Turtlebot2i Demos
+### Launch file parameters:
+* none - Mapping will resume using last ~/.ros/rtabmap.db
+* `new_rtabmap:=true 	*Delete rtabmap.db on start`
+* `localization:=true  *Use rtabmap for localization (existing map)`
+* `rviz:=true			*Load RViz with launch (local/NUC)`
+* `rtabmapviz:=true 	*Load RTAB-Map GUI with launch`
  
-	*To resume mapping:
-	roslaunch turtlebot2i_bringup turtlebot2i_demo1.launch
+## Launch Examples:
 
-	*To start a new map:
-	roslaunch turtlebot2i_bringup turtlebot2i_demo1.launch new_rtabmap:=true
+### To start a new map:
 
-	*To use existing map for localization purposes only:
-	roslaunch turtlebot2i_bringup turtlebot2i_demo1.launch localization:=true
+`roslaunch turtlebot2i_bringup turtlebot2i_demo1.launch new_rtabmap:=true`
+	
+### To resume mapping:
 
-	*Drive around then when the markers have been identified you can publish a zone destination request:
-	rostopic pub /zone_destination_request std_msgs/String "charging_zone"
-	rostopic pub /zone_destination_request std_msgs/String "pickup_zone"
-	rostopic pub /zone_destination_request std_msgs/String "sorting_zone"
+`roslaunch turtlebot2i_bringup turtlebot2i_demo1.launch`
 
-	*To start auto docking near a base station run this launch file:
-	roslaunch kobuki_auto_docking activate.launch
+### To use existing map for localization purposes only:
 
-	*Robot monitoring and operations management:
-	rqt
-	menu [Perspectives] / [Import...] and import /rqt_perspectives/NewTest.perspective
+`roslaunch turtlebot2i_bringup turtlebot2i_demo1.launch localization:=true`
 
-	*To start the block sorting demo at a docking station:
-	roslaunch turtlebot_arm_block_manipulation block_sorting_demo.launch at_dock:=true
+### Once zone markers have been identified you can publish a zone destination request:
 
-	*To start the block sorting demo (green on the right, others on the left) (sorting into bins expected to be about 77mm in height):
-	roslaunch turtlebot_arm_block_manipulation block_sorting_demo.launch
+`rostopic pub /zone_destination_request std_msgs/String "charging_zone"`
 
+`rostopic pub /zone_destination_request std_msgs/String "pickup_zone"`
 
-//Arm Tool Detection and Marker Handling (WIP)
-//Expects Expo dry erase marker in 3D printed holder to be in view
-//Works well on dry erase board with low friction
+`rostopic pub /zone_destination_request std_msgs/String "sorting_zone"`
 
-	*Bring up robot with arm and moveit:
-	roslaunch turtlebot2i_bringup turtlebot2i_demo1.launch new_rtabmap:=true
+### To start auto docking near a base station run this launch file:
 
-	*Start tool detection and pick and draw action servers:
-	roslaunch turtlebot_arm_marker_manipulation marker_demo.launch
+`roslaunch kobuki_auto_docking activate.launch`
+
+### To start the block sorting demo at a docking station:
+
+`roslaunch turtlebot_arm_block_manipulation block_sorting_demo.launch at_dock:=true`
+
+### To start the block sorting demo (green on the right, others on the left) (sorting into bins expected to be about 77mm in height):
+
+`roslaunch turtlebot_arm_block_manipulation block_sorting_demo.launch`
 
 
-//Arm Block/2cm Object Sorting & Interactive Manipulation
-//Blocks found in center view can be sorted by color (green/not-green)
-//Blocks can be clicked and moved in RViz and will be repositioned by the robot
+## Arm Tool Detection and Marker Handling (WIP)
 
-	*Bring up robot with arm and moveit:
-	roslaunch turtlebot2i_bringup turtlebot2i_demo1.launch new_rtabmap:=true
+Note: Expects Expo dry erase marker in 3D printed holder to be in view. Works well on dry erase board with low friction
 
-	*Start block detection, interactive manipulation and pickandplace action servers:
-	roslaunch turtlebot_arm_block_manipulation block_sorting_demo.launch at_dock:=true/false auto_sort:=false/true
+*Bring up robot with arm and moveit:
+
+`roslaunch turtlebot2i_bringup turtlebot2i_demo1.launch new_rtabmap:=true`
+
+* Start tool detection and pick and draw action servers:
+
+`roslaunch turtlebot_arm_marker_manipulation marker_demo.launch`
+
+
+## Arm Block/2cm Object Sorting & Interactive Manipulation
+
+* Blocks found in center view can be sorted by color (green/not-green)
+* Blocks can be clicked and moved in RViz and will be repositioned by the robot
+
+*Bring up robot with arm and moveit:
+
+`roslaunch turtlebot2i_bringup turtlebot2i_demo1.launch new_rtabmap:=true`
+
+*Start block detection, interactive manipulation and pickandplace action servers:
+
+`roslaunch turtlebot_arm_block_manipulation block_sorting_demo.launch at_dock:=true/false auto_sort:=false/true`
 
 
 ## Custom arm_pose_director (action server) with CLI example
+
 * This simple action server moves the arm to a named pose typically found in the SRDF
 
 `roslaunch turtlebot_arm_pose_director demo.launch`
@@ -83,24 +97,38 @@
 ## Pincher Arm MoveIt! Demo
 
 *On robot
+
 `roslaunch turtlebot2i_bringup turtlebot2i_basic.launch`
+
 `roslaunch turtlebot2i_moveit_config turtlebot_moveit.launch sim:=false`
 
-*Off robot
+*Off robot (unsupported WIP, stationary config)
+
 `roslaunch phantomx_pincher_arm_bringup arm.launch`
+
 `roslaunch phantomx_pincher_arm_moveit_config phantomx_pincher_arm_moveit.launch sim:=false`
 
 
 ## Gazebo Simulation 
-( http://gazebosim.org/tutorials/?tut=ros_control )
 
-	*Gazebo, arm joint controllers, empty turtlebot2i world:
-`	roslaunch turtlebot2i_gazebo turtlebot_world.launch`
+* http://gazebosim.org/tutorials/?tut=ros_control
 
-	*Arm Joint Controllers
-	`roslaunch turtlebot2i_control turtlebot2i_control.launch`
+* Gazebo, arm joint controllers, empty turtlebot2i world:
 
-	*Manually Command Arm
-	rostopic pub -1 /turtlebot/arm_shoulder_pan_position_controller/command std_msgs/Float64 "data: 0.4"
-	rostopic pub -1 /turtlebot/arm_elbow_flex_position_controller/command std_msgs/Float64 "data: 1.4"
+`roslaunch turtlebot2i_gazebo turtlebot_world.launch`
 
+* Arm Joint Controllers
+
+`roslaunch turtlebot2i_control turtlebot2i_control.launch`
+
+* Manually Command Arm
+
+`rostopic pub -1 /turtlebot/arm_shoulder_pan_position_controller/command std_msgs/Float64 "data: 0.4"`
+
+`rostopic pub -1 /turtlebot/arm_elbow_flex_position_controller/command std_msgs/Float64 "data: 1.4"`
+
+## Robot monitoring and operations management:
+
+`rqt`
+
+`menu [Perspectives] / [Import...] and import /rqt_perspectives/NewTest.perspective`
