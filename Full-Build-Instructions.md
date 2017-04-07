@@ -74,9 +74,10 @@
 
 `cd ..`
 
-`catkin_make`
+`catkin_make -j2`
 
-`goros`
+`goros` (script to source devel/setup.bash in turtlebot2i workspace)
+
 ## bashrc setup
 
 * You will need to place the following at the bottom of your .bashrc file
