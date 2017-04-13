@@ -52,7 +52,7 @@
 ` sudo apt install ros-kinetic-librealsense ros-kinetic-realsense-camera`
 
 ## TurtleBot 2i ROS Package Install
-`sudo apt install ros-kinetic-turtlebot* libudev-dev ros-kinetic-find-object-2d ros-kinetic-rtabmap-ros ros-kinetic-moveit ros-kinetic-octomap-ros ros-kinetic-manipulation-msgs`
+`sudo apt install ros-kinetic-turtlebot* libudev-dev ros-kinetic-find-object-2d ros-kinetic-rtabmap-ros ros-kinetic-moveit ros-kinetic-octomap-ros ros-kinetic-manipulation-msgs ros-kinetic-controller-manager python-wxgtk3.0`
 
 ## Setup TurtleBot2i Source Code & Catkin Environment
 
