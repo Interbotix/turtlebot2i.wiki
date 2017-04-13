@@ -4,14 +4,14 @@
 ## Set up your keys
 `sudo apt-key adv --keyserver hkp://ha.pool.sks-keyservers.net:80 --recv-key 421C365BD9FF1F717815A3895523BAEEB01FA116`
 
-`sudo apt-get update && sudo apt-get upgrade`
+`sudo apt update && sudo apt-get upgrade`
 
 **Optional:**
 
-`sudo apt-get remove libreoffice*`
+`sudo apt remove libreoffice*`
 
 ## VNC/remote ssh Setup:
-`sudo apt-get install vino ssh gedit`
+`sudo apt install vino ssh gedit`
 
 `vino-preferences`
 
@@ -38,7 +38,7 @@
 * Command Path: /usr/lib/vino/vino-server
 
 ## ROS Kinetic Dependencies & Install: 
-`sudo apt-get install git build-essential ros-kinetic-desktop`
+`sudo apt install git build-essential ros-kinetic-desktop`
 
 `sudo rosdep init`
 
@@ -49,10 +49,10 @@
 ## RealSense ROS Package Install:
 * http://wiki.ros.org/librealsense#Installation_Prerequisites
 
-` sudo apt-get install ros-kinetic-librealsense ros-kinetic-realsense-camera`
+` sudo apt install ros-kinetic-librealsense ros-kinetic-realsense-camera`
 
 ## TurtleBot 2i ROS Package Install
-`sudo apt-get install ros-kinetic-turtlebot* libudev-dev ros-kinetic-find-object-2d ros-kinetic-rtabmap-ros ros-kinetic-moveit ros-kinetic-octomap-ros ros-kinetic-manipulation-msgs`
+`sudo apt install ros-kinetic-turtlebot* libudev-dev ros-kinetic-find-object-2d ros-kinetic-rtabmap-ros ros-kinetic-moveit ros-kinetic-octomap-ros ros-kinetic-manipulation-msgs`
 
 ## Setup TurtleBot2i Source Code & Catkin Environment
 
