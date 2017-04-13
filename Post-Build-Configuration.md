@@ -1,3 +1,6 @@
+## dialout permission
+`sudo usermod -a -G dialout turtlebot`
+
 ## udev rules
 `cd ~/turtlebot2i/`
 
