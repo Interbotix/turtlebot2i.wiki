@@ -72,6 +72,8 @@
 
 `git clone https://github.com/Interbotix/ros_astra_camera -b filterlibrary`
 
+`git clone https://github.com/Interbotix/ros_astra_launch`
+
 `cd ..`
 
 `catkin_make -j2`
