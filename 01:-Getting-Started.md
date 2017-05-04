@@ -39,6 +39,6 @@ You'll find there is more than one way to start or "bringup" your robot in ROS. 
 
 https://github.com/DresnerRobotics/turtlebot2i/wiki/Setup-ROS-Monitoring-Station
 
-### Once you've properly set the ROS_MASTER_URI for the networked robot brinup RViz:
+### Once you've properly set the ROS_MASTER_URI for the networked robot bringup RViz:
 
 `roslaunch turtlebot2i_bringup remote_view.launch`
