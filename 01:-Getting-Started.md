@@ -42,3 +42,7 @@ https://github.com/DresnerRobotics/turtlebot2i/wiki/Setup-ROS-Monitoring-Station
 ### Once you've properly set the ROS_MASTER_URI for the networked robot bringup RViz:
 
 `roslaunch turtlebot2i_bringup remote_view.launch`
+
+## See also
+* http://wiki.ros.org/roslaunch
+* http://wiki.ros.org/rtabmap_ros
