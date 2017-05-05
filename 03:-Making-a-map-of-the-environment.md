@@ -37,6 +37,10 @@ There are also alternate packages with varying features and algorithms for creat
 * http://wiki.ros.org/gmapping
 * http://wiki.ros.org/cartographer
 
+You can also explore more of the features offered by RTAB-Map such as multi session mapping:
+
+* https://github.com/introlab/rtabmap/wiki/Multi-session
+
 ## References:
 * http://wiki.ros.org/turtlebot_teleop
 * http://wiki.ros.org/map_server
