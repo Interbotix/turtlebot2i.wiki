@@ -16,7 +16,17 @@ https://github.com/DresnerRobotics/turtlebot2i/wiki/02:-Teleoperation-and-Naviga
 
 `roslaunch turtlebot_teleop keyboard_teleop.launch`
 
-## 04. Going further:
+## 04. Saving map:
+
+The default location for the map database created by RTAB-Map is `~/.ros/rtabmap.db` and the file will persist after stopping the turtlebot2i_bringup. You can simply copy or rename this file to make a backup, use later or share with another robot.
+
+## 05. Viewing the map:
+
+RTAB-Map comes with a database viewer application for more information please see:
+
+https://github.com/introlab/rtabmap/wiki/Tools#database-viewer
+
+## 06. Going further:
 
 Other methods for map creation exist. One of which is called frontier_exploration:
 
