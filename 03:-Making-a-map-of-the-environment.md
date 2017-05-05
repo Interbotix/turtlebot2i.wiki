@@ -9,9 +9,26 @@ https://github.com/DresnerRobotics/turtlebot2i/wiki/01:-Getting-Started
 https://github.com/DresnerRobotics/turtlebot2i/wiki/02:-Teleoperation-and-Navigation
 
 ## 02. Bringup your robot:
+
+`roslaunch turtlebot2i_bringup turtlebot2i_demo1.launch`
+
 ## 03. Teleoperate or Navigate the environment:
+
+`roslaunch turtlebot_teleop keyboard_teleop.launch`
+
 ## 04. Going further:
 
+Other methods for map creation exist. One of which is called frontier_exploration:
+
+* http://wiki.ros.org/frontier_exploration
+
+There are also alternate packages with varying features and algorithms for creating maps:
+
+* http://wiki.ros.org/gmapping
+* http://wiki.ros.org/cartographer
+
 ## References:
-* 
-* 
+* http://wiki.ros.org/turtlebot_teleop
+* http://wiki.ros.org/map_server
+* http://wiki.ros.org/rtabmap_ros/Tutorials/MappingAndNavigationOnTurtlebot#Autonomous_Navigation
+* http://wiki.ros.org/turtlebot_navigation/Tutorials/Build%20a%20map%20with%20SLAM#On_the_TurtleBot-1
