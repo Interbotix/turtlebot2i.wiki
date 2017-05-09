@@ -1,5 +1,12 @@
 ## FAQ:
 
+* Learning ROS
+  * http://wiki.ros.org/ROS/Tutorials
+  * http://www.clearpathrobotics.com/assets/guides/ros/
+
+* Asking questions &amp; Finding answers
+  * http://answers.ros.org/questions/
+
 ## Troubleshooting:
 
 ### Error: python cannot import structs error
