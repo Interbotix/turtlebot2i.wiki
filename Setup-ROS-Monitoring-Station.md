@@ -5,7 +5,7 @@ Ubuntu 16.04+ w/ ROS Kinetic
 
 Follow Build Instructions in this wiki:
 
-https://github.com/DresnerRobotics/turtlebot2i/wiki/Full-Build-Instructions
+[Full-Build-Instructions](https://github.com/Interbotix/turtlebot2i/wiki/Full-Build-Instructions)
 
 ## Remote view the robot
 
