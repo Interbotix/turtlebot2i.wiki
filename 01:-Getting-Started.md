@@ -2,7 +2,7 @@
 
 ## 01. Follow Build Instructions in this wiki:
 
-https://github.com/DresnerRobotics/turtlebot2i/wiki/Full-Build-Instructions
+[Full-Build-Instructions](https://github.com/Interbotix/turtlebot2i/wiki/Full-Build-Instructions)
 
 ## 02. Starting your robot:
 
@@ -37,7 +37,7 @@ You'll find there is more than one way to start or "bringup" your robot in ROS. 
 
 ### Follow setup instructions for a remote ROS installation used to monitor and control the robot:
 
-https://github.com/DresnerRobotics/turtlebot2i/wiki/Setup-ROS-Monitoring-Station
+[Setup-ROS-Monitoring-Station](https://github.com/Interbotix/turtlebot2i/wiki/Setup-ROS-Monitoring-Station)
 
 ### Once you've properly set the ROS_MASTER_URI for the networked robot bringup RViz:
 
