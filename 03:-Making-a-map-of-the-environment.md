@@ -4,9 +4,9 @@
 
 The previous wiki documents will help in understanding the concepts used during map creation.
 
-https://github.com/DresnerRobotics/turtlebot2i/wiki/01:-Getting-Started
+[Getting-Started](https://github.com/Interbotix/turtlebot2i/wiki/01:-Getting-Started)
 
-https://github.com/DresnerRobotics/turtlebot2i/wiki/02:-Teleoperation-and-Navigation
+[Teleoperation-and-Navigation](https://github.com/Interbotix/turtlebot2i/wiki/02:-Teleoperation-and-Navigation)
 
 ## 02. Bringup your robot:
 
