@@ -2,7 +2,7 @@
 
 ## 01. Follow Getting Started in this wiki:
 
-https://github.com/DresnerRobotics/turtlebot2i/wiki/01:-Getting-Started
+[Getting-Started](https://github.com/Interbotix/turtlebot2i/wiki/01:-Getting-Started)
 
 ## 02. Teleoperation
 
@@ -10,11 +10,11 @@ The Turtlebot 2i supports the turtlebot_teleop package which works with multiple
 
 * To control the robot base with a keyboard launch:
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `roslaunch turtlebot_teleop keyboard_teleop.launch`
+  * `roslaunch turtlebot_teleop keyboard_teleop.launch`
 
 * To control the robot base with a PS3 controller launch:
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  `roslaunch turtlebot_teleop ps3_teleop.launch`
+  * `roslaunch turtlebot_teleop ps3_teleop.launch`
 
 ## 03. Navigation
 
