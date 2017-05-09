@@ -4,8 +4,8 @@
 
 The previous wiki documents will help when interacting with objects:
 
-https://github.com/DresnerRobotics/turtlebot2i/wiki/01:-Getting-Started
-https://github.com/DresnerRobotics/turtlebot2i/wiki/Setup-ROS-Monitoring-Station
+[Getting-Started](https://github.com/Interbotix/turtlebot2i/wiki/01:-Getting-Started)
+[Setup-ROS-Monitoring-Station](https://github.com/Interbotix/turtlebot2i/wiki/Setup-ROS-Monitoring-Station)
 
 ## 02. Bringup your robot:
 
