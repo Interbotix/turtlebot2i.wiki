@@ -4,13 +4,13 @@
 
 The previous wiki documents will help with this guide:
 
-https://github.com/DresnerRobotics/turtlebot2i/wiki/01:-Getting-Started
+[Getting-Started](https://github.com/Interbotix/turtlebot2i/wiki/01:-Getting-Started)
 
-https://github.com/DresnerRobotics/turtlebot2i/wiki/02:-Teleoperation-and-Navigation
+[Teleoperation-and-Navigation](https://github.com/Interbotix/turtlebot2i/wiki/02:-Teleoperation-and-Navigation)
 
 ## 02. Print and place signs:
 
-https://github.com/DresnerRobotics/turtlebot2i/tree/master/turtlebot2i_misc/zoning_demo_signs
+https://github.com/Interbotix/turtlebot2i/tree/master/turtlebot2i_misc/zoning_demo_signs
 
 Example signs are pre-trained in the find_object_2d database. The find_object_2d package is used as part of the turtlebot_zoning_demo. It uses OpenCV feature matching to find objects and estimate angle and rotation. In conjunction with the depth data and the robot's position in the world we are given an accurate estimation of an object's position in 3D space. 
 
