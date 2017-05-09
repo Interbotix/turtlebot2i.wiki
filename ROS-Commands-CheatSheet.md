@@ -1,22 +1,22 @@
 # Testing Hardware & Sensors
 
 ### Kobuki Base
-` roslaunch KOBUKI_PCKG PLACEHOLDER.launch`
+`roslaunch kobuki_node minimal.launch --screen`
+* http://wiki.ros.org/kobuki/Tutorials/Examine%20Kobuki
 
 ### Arbotix
-` roslaunch arbotix_ros PLACEHOLDER.launch`
+`roslaunch turtlebot2i_bringup phantomx_pincher_arm.launch`
 
 ### RealSense SR300
-` roslaunch realsense_camera sr300_nodelet_rgbd.launch`
+`roslaunch realsense_camera sr300_nodelet_rgbd.launch`
 
 ### RealSense ZR300
 
-` roslaunch realsense_camera PLACEHOLDER.launch`
+`roslaunch realsense_camera zr300_nodelet_rgdb.launch`
 
 ### Astra Camera
 
-` roslaunch astra_camera PLACEHOLDER.launch`
-
+`roslaunch astra_launch astra.launch`
 
 # TurtleBot 2i Bringup & Demo Launch
 
@@ -24,7 +24,7 @@
 
 `roslaunch turtlebot2i_bringup turtlebot2i_basic.launch`
 
-### To bring up the full robot with mapping, arm pose manager, moveit and zone detection:
+### To bring up the full robot with mapping, arm director, moveit and zone detection:
 
 `roslaunch turtlebot2i_bringup turtlebot2i_demo1.launch`
 
@@ -63,11 +63,11 @@
 
 ### To start the block sorting demo at a docking station:
 
-`roslaunch turtlebot_arm_block_manipulation block_sorting_demo.launch at_dock:=true`
+`roslaunch turtlebot2i_block_manipulation block_sorting_demo.launch at_dock:=true`
 
 ### To start the block sorting demo (green on the right, others on the left) (sorting into bins expected to be about 77mm in height):
 
-`roslaunch turtlebot_arm_block_manipulation block_sorting_demo.launch`
+`roslaunch turtlebot2i_block_manipulation block_sorting_demo.launch`
 
 ## Pincher Arm MoveIt! Demo
 
@@ -86,7 +86,7 @@
 
 ### Start block detection, interactive manipulation and pickandplace action servers:
 
-`roslaunch turtlebot_arm_block_manipulation block_sorting_demo.launch at_dock:=true/false auto_sort:=false/true`
+`roslaunch turtlebot2i_block_manipulation block_sorting_demo.launch at_dock:=true/false auto_sort:=false/true`
 
 ## Arm Tool Detection and Marker Handling (WIP)
 
@@ -98,13 +98,13 @@ Note: Expects Expo dry erase marker in 3D printed holder to be in view. Works we
 
 ### Start tool detection and pick and draw action servers:
 
-`roslaunch turtlebot_arm_marker_manipulation marker_demo.launch`
+`roslaunch turtlebot2i_marker_manipulation marker_demo.launch`
 
-## Custom arm_pose_director (action server) with CLI example
+## Turtlebot2i arm director (action server)
 
-* This simple action server moves the arm to a named pose typically found in the SRDF
+* The turtlebot2i_arm_director uses the MoveIt! planning interface to position the arm. This is a simple action server example that moves the arm to a named pose typically found in the SRDF
 
-`roslaunch turtlebot_arm_pose_director demo.launch`
+`roslaunch turtlebot2i_arm_director demo.launch`
 
 `rostopic pub /named_pose_director/goal turtlebot_arm_pose_director/NamedPoseDirectorActionGoal '{goal: { named_pose: "pose_parked"}}'`
 
