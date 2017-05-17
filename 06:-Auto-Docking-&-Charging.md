@@ -16,5 +16,9 @@ The robot can automatically dock with the docking station in an appropriate area
 
 `roslaunch kobuki_auto_docking activate.launch`
 
+## Charging:
+
+Charging will automatically begin when the robot is docked. If you do not have a dock the Kobuki base charger can be used to charge the base battery pack as well as the LiPo connected to the OpenUPS unit. 
+
 ## References:
 * http://wiki.ros.org/kobuki/Tutorials/Automatic%20Docking
