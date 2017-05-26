@@ -16,7 +16,7 @@ The previous wiki documents will help when interacting with objects:
 
 Once the robot is ready (objects reachable in arm workspace) launch the block_manipluation package:
 
-`roslaunch turtlebot_arm_block_manipulation block_sorting_demo.launch`
+`roslaunch turtlebot2i_block_manipulation block_sorting_demo.launch`
 
 The terminal will accept two commands as input `d` to detect objects and `m` to move the objects autonomously.
 
@@ -28,7 +28,7 @@ The block_sorting_demo also supports simple pick and place operations using inte
 
 The autonomous sorting demo will move objects in front of the robot to the left and right sides of the arm workspace. If you haven't started the block_manipulation package and would like the robot to immediately sort execute
 
-`roslaunch turtlebot_arm_block_manipulation block_sorting_demo.launch auto_sort:=true`
+`roslaunch turtlebot2i_block_manipulation block_sorting_demo.launch auto_sort:=true`
 
 You also have the option of inputting commands via the terminal whether you've launched with the auto_sort argument or not ( `d` to detect objects and `m` to move the objects autonomously ). 
 
