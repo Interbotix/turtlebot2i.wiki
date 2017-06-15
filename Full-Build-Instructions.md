@@ -118,6 +118,13 @@
 
 `gedit 99-turtlebot2i.rules`
 
+* At this point we need to execute a couple commands that will return the serial number for the ArbotiX and the Kobuki. Remove and/or Re-plug both the Arbotix and the Kobuki USB cables before running these commands:
+
+* `udevadm info -a -n /dev/ttyUSB0 | grep '{serial}' | head -n1`
+* `udevadm info -a -n /dev/ttyUSB1 | grep '{serial}' | head -n1`
+
+* The output from these commands are the serial numbers used to fill in the blanks of lines 6 and 7 of the 99-turtlebot2i.rules file.
+
 `sudo cp ./99-turtlebot2i.rules /etc/udev/rules.d/`
 
 ## References:
