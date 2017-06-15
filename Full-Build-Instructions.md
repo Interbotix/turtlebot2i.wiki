@@ -64,7 +64,7 @@
 
 `cd ~/turtlebot2i/src`
 
-`git clone https://github.com/dresnerrobotics/turtlebot2i.git .`
+`git clone https://github.com/Interbotix/turtlebot2i.git .`
 
 `git clone https://github.com/Interbotix/arbotix_ros.git -b turtlebot2i`
 
