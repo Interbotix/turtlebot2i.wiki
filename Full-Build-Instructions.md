@@ -74,15 +74,13 @@
 
 `git clone https://github.com/Interbotix/ros_astra_launch`
 
-`cd ..`
+`cd ~/turtlebot2i`
 
 `catkin_make -j2`
 
-`goros` (script to source devel/setup.bash in turtlebot2i workspace)
-
 ## bashrc setup
 
-* You will need to place the following at the bottom of your .bashrc file
+* You will need to place the following at the bottom of your ~/.bashrc file
 
 `source /opt/ros/kinetic/setup.bash`
 
