@@ -81,6 +81,7 @@
 ## bashrc setup
 
 * You will need to place the following at the bottom of your ~/.bashrc file
+* Be sure to replace example.hostname with your computer's hostname
 
 `source /opt/ros/kinetic/setup.bash`
 
@@ -97,10 +98,6 @@
 `export TURTLEBOT_STACKS=interbotix`
 
 `export TURTLEBOT_ARM=pincher`
-
-* For ZR300 Config, replace astra with zr300
-
-`export TURTLEBOT_3D_SENSOR=zr300`
 
 ## dialout permission
 `sudo usermod -a -G dialout turtlebot`
