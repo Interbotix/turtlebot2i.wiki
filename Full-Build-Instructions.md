@@ -81,6 +81,7 @@
 ## bashrc setup
 
 * You will need to place the following at the bottom of your ~/.bashrc file
+* Edit .bashrc with your choice of editor ( gedit, nano, vi )
 * Be sure to replace example.hostname with your computer's hostname
 
 `source /opt/ros/kinetic/setup.bash`
