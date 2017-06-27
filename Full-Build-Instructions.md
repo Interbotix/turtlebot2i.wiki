@@ -112,7 +112,7 @@
 
 `rosrun astra_camera create_udev_rules`
 
-`cd ~/turtlebot2i/src/turtlebot2i/turtlebot2i_misc`
+`cd ~/turtlebot2i/src/turtlebot2i_misc`
 
 `gedit 99-turtlebot2i.rules`
 
