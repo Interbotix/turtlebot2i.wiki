@@ -47,7 +47,13 @@
 `apt-cache search ros-kinetic` (not actual dependency)
 
 ## RealSense ROS Package Install:
-* http://wiki.ros.org/librealsense#Installation_Prerequisites
+* [Prerequisites](http://wiki.ros.org/librealsense#Installation_Prerequisites)
+
+`wget -O enable_kernel_sources.sh http://bit.ly/en_krnl_src`
+
+`bash ./enable_kernel_sources.sh`
+
+* Sensor package
 
 ` sudo apt install ros-kinetic-librealsense ros-kinetic-realsense-camera`
 
