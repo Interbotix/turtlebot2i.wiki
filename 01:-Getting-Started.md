@@ -4,7 +4,15 @@
 
 [Full-Build-Instructions](https://github.com/Interbotix/turtlebot2i/wiki/Full-Build-Instructions)
 
-## 02. Starting your robot:
+## 02. Power-on sequence:
+
+* Disconnect charger and switch off battery power to OpenUPS
+* Switch on battery power to the OpenUPS
+* Connect 19V charge power to Kobuki base
+* Power on NUC
+* Disconnect charge power as needed
+
+## 03. Starting your robot:
 
 You'll find there is more than one way to start or "bringup" your robot in ROS. In some situations you might only desire control over the mobile base and others you'll want full control including the base, arm and sensors. For the majority of what we will cover we'll bringup the entire robot so all sensor information and features will be available.
 
@@ -33,7 +41,7 @@ You'll find there is more than one way to start or "bringup" your robot in ROS. 
 
 `roslaunch turtlebot2i_bringup turtlebot2i_demo1.launch localization:=true`
 
-## 03. Visualizing robot state, sensors and sensed environment:
+## 04. Visualizing robot state, sensors and sensed environment:
 
 ### Follow setup instructions for a remote ROS installation used to monitor and control the robot:
 
