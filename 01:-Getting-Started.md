@@ -6,7 +6,8 @@
 
 ## 02. Power-on sequence:
 
-* Disconnect charger and switch off battery power to OpenUPS
+If you robot is not already powered off disconnect 19V charger and switch off battery power from the OpenUPS to prepare for Power-on sequence.
+
 * Switch on battery power to the OpenUPS
 * Connect 19V charge power to Kobuki base
 * Power on NUC
