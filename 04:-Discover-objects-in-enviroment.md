@@ -30,11 +30,11 @@ While monitoring in RViz you can subscribe to `zone_visualization_marker` to vis
 
 Once the signs have been discovered it is easy to navigate between their locations in the map. The zone_destination_node listens for messages published to the `zone_destination_request` topic. If the requested zone has been identified the move_base action client will receive a goal and the navigation stack will attempt to bring the robot to the destination safely.
 
-`rostopic pub /zone_destination_request std_msgs/String "charging_zone"`
+`rostopic pub /zone_destination_request std_msgs/String "charging_zone" --once`
 
-`rostopic pub /zone_destination_request std_msgs/String "pickup_zone"`
+`rostopic pub /zone_destination_request std_msgs/String "pickup_zone" --once`
 
-`rostopic pub /zone_destination_request std_msgs/String "sorting_zone"`
+`rostopic pub /zone_destination_request std_msgs/String "sorting_zone" --once`
 
 ## References:
 * http://wiki.ros.org/find_object_2d
