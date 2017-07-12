@@ -16,7 +16,9 @@ Example signs are pre-trained in the find_object_2d database. The find_object_2d
 
 ## 03. Bringup robot:
 
-`roslaunch turtlebot2i_bringup turtlebot2i_demo1.launch`
+For best results, first use the robot to build a map of the environment. Then start the robot in localization mode:
+
+`roslaunch turtlebot2i_bringup turtlebot2i_demo1.launch localization:=true`
 
 ## 04. Find objects:
 
