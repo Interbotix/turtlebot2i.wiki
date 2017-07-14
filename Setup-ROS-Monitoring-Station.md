@@ -9,6 +9,15 @@ Follow Build Instructions in this wiki:
 
 ## Remote view the robot
 
+* Bringup the robot via VNC or SSH connection
+* Configure your remote computer to communicate with ROS on the robot
+
+`cd ~/turtlebot2i/`
+
+`source devel/setup.bash`
+
+Replace _my.robot.address_ with the hostname of your robot in the following command:
+
 `export ROS_MASTER_URI=http://my.robot.address:11311`
 
 `roslaunch turtlebot2i_bringup remote_view.launch`
