@@ -21,3 +21,8 @@ Replace _my.robot.address_ with the hostname of your robot in the following comm
 `export ROS_MASTER_URI=http://my.robot.address:11311`
 
 `roslaunch turtlebot2i_bringup remote_view.launch`
+
+## Relevant Information
+
+* http://wiki.ros.org/ROS/NetworkSetup
+* http://wiki.ros.org/turtlebot/Tutorials/indigo/Network%20Configuration
