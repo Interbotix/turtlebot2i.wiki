@@ -82,7 +82,7 @@
 
 `cd ~/turtlebot2i`
 
-`catkin_make -j2`
+`catkin_make`
 
 ## bashrc setup
 
