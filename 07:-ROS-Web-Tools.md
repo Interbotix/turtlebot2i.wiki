@@ -75,3 +75,8 @@ Open a web browser and navigate to:
 http://turtlebot.local/turtlebot2i_webtools_local.html
 
 Change turtlebot.local to match the hostname or IP address of your robot if necessary.
+
+## More Information
+
+* <http://robotwebtools.org/>
+* <http://mobaxterm.mobatek.net/>
