@@ -60,15 +60,25 @@
 * Kernel 4.10 installation work-around
 
 `sudo apt-get install libglfw3-dev`
+
 `cd ~`
+
 `git clone https://github.com/IntelRealSense/librealsense.git`
+
 `cd librealsense`
+
 `mkdir build && cd build`
+
 `cmake ../`
+
 `make && sudo make install`
+
 `cd ..`
+
 `sudo cp config/99-realsense-libusb.rules /etc/udev/rules.d/`
+
 `sudo udevadm control --reload-rules && udevadm trigger`
+
 `./scripts/patch-realsense-ubuntu-xenial.sh`
 
 ## TurtleBot 2i ROS Package Install
