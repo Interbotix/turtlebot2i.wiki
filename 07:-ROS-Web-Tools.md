@@ -74,7 +74,7 @@ Open a web browser and navigate to:
 
 http://turtlebot.local/turtlebot2i_webtools_local.html
 
-Change turtlebot.local to match the hostname or IP address of your robot if necessary.
+Change turtlebot.local in the HTML source to match the hostname or IP address of your robot if necessary.
 
 ## More Information
 
