@@ -1,3 +1,6 @@
+## Install Dev branch of GTK 3 for compilers
+`sudo apt-get install build-essential libgtk-3-dev` 
+
 ## Setup your sources.list
 `sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'`
 
