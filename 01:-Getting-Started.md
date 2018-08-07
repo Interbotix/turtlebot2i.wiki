@@ -59,3 +59,5 @@ You'll find there is more than one way to start or "bringup" your robot in ROS. 
 ## See also
 * http://wiki.ros.org/roslaunch
 * http://wiki.ros.org/rtabmap_ros
+
+The default password for your turtlebot if purchased from us directly is: _turtlebot_
