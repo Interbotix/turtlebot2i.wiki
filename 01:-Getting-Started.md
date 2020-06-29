@@ -19,9 +19,9 @@ You'll find there is more than one way to start or "bringup" your robot in ROS. 
 
 ### To bring up the full robot with mapping, arm pose manager, moveit and zone detection:
 
-`cd ~/turtlebot2i`
+`cd ~/turtlebot2i` (only for Turtlebots preloaded with software)
 
-`source devel/setup.bash`
+`source devel/setup.bash` (only for Turtlebots preloaded with software)
 
 `roslaunch turtlebot2i_bringup turtlebot2i_demo1.launch`
 
