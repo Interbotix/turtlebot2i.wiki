@@ -97,11 +97,11 @@
 
 `cd ~/turtlebot2i/src`
 
-`git clone https://github.com/Interbotix/turtlebot2i.git .`
+`git clone https://github.com/Interbotix/turtlebot2i.git -b turtlebot2i_old .`
 
 `git clone https://github.com/Interbotix/arbotix_ros.git -b turtlebot2i`
 
-`git clone https://github.com/Interbotix/phantomx_pincher_arm.git`
+`git clone https://github.com/Interbotix/phantomx_pincher_arm.git -b turtlebot2i_old`
 
 `git clone https://github.com/Interbotix/ros_astra_camera -b filterlibrary`
 
