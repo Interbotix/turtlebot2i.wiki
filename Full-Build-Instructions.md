@@ -1,3 +1,6 @@
+## Note
+These instructions showcase the installation procedure for Turtlebots pre-loaded with software and using the SR300 Developer Kit by [Creative](https://support.creative.com/Products/ProductDetails.aspx?catID=218&CatName=Cameras&subCatID=231&subCatName=MIDI+Keyboards&prodID=22906&prodName=Intel+RealSense+Developer+Kit+(SR300)&bTopTwenty=1&VARSET=prodfaq:PRODFAQ_22906,VARSET=CategoryID:218). For the newer Turtlebot2i kits that come with the SR305 camera by [Intel](https://www.intelrealsense.com/depth-camera-sr305/), refer to the installation guide [here](https://github.com/Interbotix/turtlebot2i/blob/master/INSTALLATION.md).
+
 ## Install Dev branch of GTK 3 for compilers
 `sudo apt-get install build-essential libgtk-3-dev` 
 
