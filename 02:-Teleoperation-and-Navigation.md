@@ -6,7 +6,7 @@
 
 ## 02. Teleoperation
 
-The Turtlebot 2i supports the turtlebot_teleop package which works with multiple input devices. 
+The Turtlebot 2i supports the turtlebot_teleop package which works with multiple input devices. You must first start the kobuki base controllers by running any launch file that contains mobile base startup. Then, choose your input device and run either command below:
 
 * To control the robot base with a keyboard launch:
 
